@@ -44,8 +44,10 @@ function render() {
 
 function start() {
   try {
-    story = createSession(compiledStory, scenarios[Number(scenarioSelect.value)]);
     output.replaceChildren();
+    choices.replaceChildren();
+    story = null;
+    story = createSession(compiledStory, scenarios[Number(scenarioSelect.value)]);
     render();
   } catch (error) {
     showError(error);
