@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robot troubleshooting</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Robot troubleshooting</h1>
+    <p>The fictional robot will not move. Complete the simulated checks to investigate.</p>
+    <div class="controls">
+      <label for="scenario">Simulated input case</label>
+      <select id="scenario" disabled></select>
+      <button id="restart" type="button" disabled>Restart</button>
+    </div>
+    <p>Changing the case starts a new investigation.</p>
+    <p id="status" role="status">Loading guide…</p>
+    <div id="output" role="log" aria-label="Investigation transcript"></div>
+    <div id="choices" aria-label="Available choices"></div>
+  </main>
+</body>
+</html>
